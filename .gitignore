@@ -1,34 +1,22 @@
-#### B. Tu archivo `.gitignore`
-Este archivo está configurado para cubrir los entornos más usados en proyectos de instrumentación (Arduino IDE, PlatformIO, STM32, MPLAB/PIC):
-
-```gitignore
-# Archivos compilados y ejecutables
-*.o
-*.obj
-*.bin
+# --- Archivos temporales de Arduino y compilación ---
 *.hex
 *.elf
-*.out
-*.exe
-*.map
-*.lst
-
-# Carpetas de compilación (PlatformIO / MPLAB / CMake)
-.pio/
+*.bin
 build/
-Build/
-Debug/
-Release/
-dist/
-nbproject/private/
+tmp/
+*.tmp
 
-# Editores de código e IDEs
-.vscode/
-.idea/
-*.suo
-*.user
+# --- Archivos de respaldo y temporales de Proteus ---
+*.pdsbak
+*.DBK
+*.workspace
+*.LOG
+*.SDF
 
-# Archivos temporales del sistema operativo
-.DS_Store
+# --- Archivos del sistema operativo (Windows / macOS) ---
 Thumbs.db
-desktop.ini
+Desktop.ini
+.DS_Store
+
+# --- Carpetas de editor (VS Code) ---
+.vscode/
