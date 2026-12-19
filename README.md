@@ -11,6 +11,7 @@ Escuela Profesional de Ingeniería Electrónica y Telecomunicaciones
 **Docente:** Mg. Ing. Roosebelt Yonatan Carmen Aguirre  
 
 ---
+<img width="1337" height="599" alt="image" src="https://github.com/user-attachments/assets/8c9d371f-eec8-46ec-a99e-ebec1870ba27" />
 
 ## Descripción General
 
