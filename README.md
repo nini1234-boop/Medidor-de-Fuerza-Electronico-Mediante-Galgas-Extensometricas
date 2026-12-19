@@ -74,5 +74,5 @@ Prototipo funcional de una **báscula digital de plataforma de hasta 100 kg**, b
 | 75.0 kg | 1.40 V | 1.10 V | `75 kg` | `[FIJO]` |
 | 90.0 kg | 1.62 V | 1.32 V | `90 kg` | `[FIJO]` |
 
-Ver demostración de la báscula de 100 kg en funcionamiento
+Video del funcionamiento de la báscula de 100 kg
 https://drive.google.com/file/d/1uBewaNWnwiubo6TFSNSIzcjGtq4K_D6P/view?usp=sharing
